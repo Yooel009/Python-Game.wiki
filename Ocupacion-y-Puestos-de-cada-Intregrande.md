@@ -1,0 +1,1 @@
+Para el caso de la historia y el manuel de juego Yoel Martinez va a ser el encargado general y La creacion del codigo Kevin Muñoz.
